@@ -1,0 +1,18 @@
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales de MATLAB y figuras regenerables
+*.asv
+*.m~
+*.mex*
+MATLAB_Simulacion_y_Diseno/Figuras_Informe_v3/
+
+# Compilaciones temporales de Arduino IDE / PlatformIO
+build/
+*.hex
+*.elf
+*.bin
+*.lst
+*.sym
